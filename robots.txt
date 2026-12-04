@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranjold.github.io/sitemap.xml
