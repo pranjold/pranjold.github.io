@@ -17,6 +17,6 @@ Then open `http://localhost:8000`.
 - `index.html` — semantic single-page portfolio
 - `styles.css` — responsive light/dark design system
 - `script.js` — theme persistence and mobile navigation
-- `assets/irfan-sarwar-pranjol-resume.pdf` — public-safe résumé without phone numbers, personal email addresses, or street address
+- `assets/irfan-sarwar-pranjol-resume.pdf` — current engineering résumé provided by Irfan Sarwar Pranjol
 
 The site is intentionally dependency-free for reliable GitHub Pages deployment and straightforward maintenance.
